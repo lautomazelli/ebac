@@ -4,6 +4,8 @@ Blog desenvolvido como projeto de estudo da EBAC, utilizando Next.js e TypeScrip
 
 O projeto apresenta conteúdos sobre Tarot, autoconhecimento, relacionamentos, recomeços e experiências, com uma identidade visual inspirada na marca Casa Áurea.
 
+Acesse: https://casa-aurea-blog.vercel.app
+
 ## Funcionalidades
 
 - Página inicial com listagem de artigos.
@@ -58,7 +60,7 @@ Acesse no navegador:
 http://localhost:3000
 ```
 
-## 🏗️ Build de produção
+## Build de produção
 
 Para gerar a versão otimizada do projeto:
 
